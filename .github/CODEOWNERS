@@ -1,5 +1,5 @@
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
-* @sonarsource/platform-eng-xp-squad
+* @sonarsource/platform-engineering-xp-squad
 
 # Protect the CODEOWNERS file itself
-.github/CODEOWNERS @sonarsource/platform-eng-xp-squad
+.github/CODEOWNERS @sonarsource/platform-engineering-xp-squad
