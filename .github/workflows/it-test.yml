@@ -18,7 +18,7 @@ jobs:
         id: test-data
         uses: ./
         with:
-          organization: "SonarSource"
+          organization: "Sonar-Private"
           repository: "sonar-dummy"
           branch: "master"
           version: "4242.42.42.43"
@@ -40,7 +40,7 @@ jobs:
         id: test-data
         uses: ./
         with:
-          organization: "SonarSource"
+          organization: "Sonar-Private"
           repository: "sonar-dummy"
           branch: "master"
           version: "4242.42.42.43"
