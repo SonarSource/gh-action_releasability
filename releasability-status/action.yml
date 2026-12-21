@@ -13,7 +13,9 @@ runs:
     # config-pip must run before setup-python: setup-python's own pip upgrade step
     # hits public PyPI directly, which fails when direct PyPI/registry egress is blocked.
     # It also exports the Artifactory credentials used by the scoped Pipenv mirrors below.
-    - uses: SonarSource/ci-github-actions/config-pip@v1
+    - uses: SonarSource/ci-github-actions/config-pip@v2
+      env:
+        BUILD_NUMBER: ${{ env.BUILD_NUMBER || '0' }}
 
     - id: setup_python
       name: Setup python
