@@ -1,4 +1,4 @@
-FROM python:3.14-slim@sha256:fa0acdcd760f0bf265bc2c1ee6120776c4d92a9c3a37289e17b9642ad2e5b83b AS build-env
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS build-env
 ADD . /app
 WORKDIR /app
 RUN pip install --upgrade pip
@@ -6,7 +6,7 @@ RUN pip install pipenv
 RUN pipenv requirements > requirements.txt
 RUN pip install --target=/app -r requirements.txt
 
-FROM python:3.14-slim@sha256:fa0acdcd760f0bf265bc2c1ee6120776c4d92a9c3a37289e17b9642ad2e5b83b
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 COPY --from=build-env /app /app
 
 ENV PYTHONPATH=/app
